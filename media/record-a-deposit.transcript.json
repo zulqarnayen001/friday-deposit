@@ -1,0 +1,388 @@
+{
+ "cues": [
+  {
+   "id": "c001",
+   "start": 0.31,
+   "end": 5.4,
+   "text": "It's twenty to five on a Friday, in your first week at Harbourline Realty.",
+   "chapter": 1,
+   "speaker": "Carmen"
+  },
+  {
+   "id": "c002",
+   "start": 5.81,
+   "end": 9.9,
+   "text": "Marcus Bell drops an envelope on your desk on his way out to a showing.",
+   "chapter": 1,
+   "speaker": "Carmen"
+  },
+  {
+   "id": "c003",
+   "start": 10.2,
+   "end": 13.46,
+   "text": "Inside is a cheque for $20,000.",
+   "chapter": 1,
+   "speaker": "Carmen"
+  },
+  {
+   "id": "c004",
+   "start": 13.99,
+   "end": 17.57,
+   "text": "It's the deposit on 48 Birchmount Lane, from the buyers,",
+   "chapter": 1,
+   "speaker": "Carmen"
+  },
+  {
+   "id": "c005",
+   "start": 17.59,
+   "end": 19.6,
+   "text": "Tom and Aisha Greene.",
+   "chapter": 1,
+   "speaker": "Carmen"
+  },
+  {
+   "id": "c006",
+   "start": 19.84,
+   "end": 24.01,
+   "text": "That money isn't the brokerage's, and it isn't Marcus's.",
+   "chapter": 1,
+   "speaker": "Carmen"
+  },
+  {
+   "id": "c007",
+   "start": 24.16,
+   "end": 27.11,
+   "text": "It belongs to the Greenes until the sale closes.",
+   "chapter": 1,
+   "speaker": "Carmen"
+  },
+  {
+   "id": "c008",
+   "start": 27.38,
+   "end": 29.56,
+   "text": "We hold it for them in the trust account,",
+   "chapter": 1,
+   "speaker": "Carmen"
+  },
+  {
+   "id": "c009",
+   "start": 29.58,
+   "end": 32.67,
+   "text": "which is a bank account we keep apart from our own money.",
+   "chapter": 1,
+   "speaker": "Carmen"
+  },
+  {
+   "id": "c010",
+   "start": 32.87,
+   "end": 35.31,
+   "text": "I'm Carmen, the office manager.",
+   "chapter": 1,
+   "speaker": "Carmen"
+  },
+  {
+   "id": "c011",
+   "start": 35.88,
+   "end": 40.1,
+   "text": "Before you go home tonight, Back Office has to show how much came in,",
+   "chapter": 1,
+   "speaker": "Carmen"
+  },
+  {
+   "id": "c012",
+   "start": 40.12,
+   "end": 43.19,
+   "text": "who is holding it, and when it goes to the bank.",
+   "chapter": 1,
+   "speaker": "Carmen"
+  },
+  {
+   "id": "c013",
+   "start": 43.52,
+   "end": 45.41,
+   "text": "Here's how I record a deposit.",
+   "chapter": 1,
+   "speaker": "Carmen"
+  },
+  {
+   "id": "c014",
+   "start": 48.79,
+   "end": 50.26,
+   "text": "Start in Deals.",
+   "chapter": 2,
+   "speaker": "Carmen"
+  },
+  {
+   "id": "c015",
+   "start": 50.81,
+   "end": 55.9,
+   "text": "Type Birchmount in the search box, and open deal 2611.",
+   "chapter": 2,
+   "speaker": "Carmen"
+  },
+  {
+   "id": "c016",
+   "start": 56.24,
+   "end": 60.38,
+   "text": "Before you enter anything, read what the contract says.",
+   "chapter": 2,
+   "speaker": "Carmen"
+  },
+  {
+   "id": "c017",
+   "start": 60.79,
+   "end": 65.74,
+   "text": "The deposit is $20,000, payable to Harbourline Realty in trust.",
+   "chapter": 2,
+   "speaker": "Carmen"
+  },
+  {
+   "id": "c018",
+   "start": 66.19,
+   "end": 67.36,
+   "text": "Now look at the cheque.",
+   "chapter": 2,
+   "speaker": "Carmen"
+  },
+  {
+   "id": "c019",
+   "start": 67.49,
+   "end": 70.75,
+   "text": "It's the same amount, and it's made out to us in trust,",
+   "chapter": 2,
+   "speaker": "Carmen"
+  },
+  {
+   "id": "c020",
+   "start": 70.77,
+   "end": 72.36,
+   "text": "so it's good to record.",
+   "chapter": 2,
+   "speaker": "Carmen"
+  },
+  {
+   "id": "c021",
+   "start": 74.54,
+   "end": 76.54,
+   "text": "Go to the Deposits tab.",
+   "chapter": 3,
+   "speaker": "Carmen"
+  },
+  {
+   "id": "c022",
+   "start": 76.99,
+   "end": 81.86,
+   "text": "Nothing has been received yet, so the full $20,000 shows as outstanding.",
+   "chapter": 3,
+   "speaker": "Carmen"
+  },
+  {
+   "id": "c023",
+   "start": 82.43,
+   "end": 84.16,
+   "text": "Select Add deposit.",
+   "chapter": 3,
+   "speaker": "Carmen"
+  },
+  {
+   "id": "c024",
+   "start": 86.65,
+   "end": 89.9,
+   "text": "The first question is who holds the money.",
+   "chapter": 4,
+   "speaker": "Carmen"
+  },
+  {
+   "id": "c025",
+   "start": 90.21,
+   "end": 94.32,
+   "text": "This cheque came to our office, so choose Our trust account.",
+   "chapter": 4,
+   "speaker": "Carmen"
+  },
+  {
+   "id": "c026",
+   "start": 94.59,
+   "end": 97.69,
+   "text": "If another brokerage or a title company were holding it,",
+   "chapter": 4,
+   "speaker": "Carmen"
+  },
+  {
+   "id": "c027",
+   "start": 97.71,
+   "end": 101.86,
+   "text": "you'd choose that and type their name, and the money would stay off our books.",
+   "chapter": 4,
+   "speaker": "Carmen"
+  },
+  {
+   "id": "c028",
+   "start": 103.783,
+   "end": 105.693,
+   "text": "Enter the amount on the cheque.",
+   "chapter": 5,
+   "speaker": "Carmen"
+  },
+  {
+   "id": "c029",
+   "start": 106.183,
+   "end": 108.153,
+   "text": "Today it matches the contract.",
+   "chapter": 5,
+   "speaker": "Carmen"
+  },
+  {
+   "id": "c030",
+   "start": 108.403,
+   "end": 111.763,
+   "text": "When it doesn't, you still enter what actually arrived,",
+   "chapter": 5,
+   "speaker": "Carmen"
+  },
+  {
+   "id": "c031",
+   "start": 111.783,
+   "end": 114.233,
+   "text": "and Back Office shows you what's outstanding.",
+   "chapter": 5,
+   "speaker": "Carmen"
+  },
+  {
+   "id": "c032",
+   "start": 114.573,
+   "end": 117.393,
+   "text": "The date received is today, Friday,",
+   "chapter": 5,
+   "speaker": "Carmen"
+  },
+  {
+   "id": "c033",
+   "start": 117.663,
+   "end": 120.653,
+   "text": "even though the bank won't see this cheque until Monday.",
+   "chapter": 5,
+   "speaker": "Carmen"
+  },
+  {
+   "id": "c034",
+   "start": 121.343,
+   "end": 124.093,
+   "text": "Then choose who it came from, pick Cheque,",
+   "chapter": 5,
+   "speaker": "Carmen"
+  },
+  {
+   "id": "c035",
+   "start": 124.243,
+   "end": 125.653,
+   "text": "and add the cheque number.",
+   "chapter": 5,
+   "speaker": "Carmen"
+  },
+  {
+   "id": "c036",
+   "start": 128.343,
+   "end": 132.313,
+   "text": "Save the deposit, and Back Office writes a receipt.",
+   "chapter": 6,
+   "speaker": "Carmen"
+  },
+  {
+   "id": "c037",
+   "start": 132.803,
+   "end": 136.833,
+   "text": "Send it, so Marcus and the Greenes both know the money is on record.",
+   "chapter": 6,
+   "speaker": "Carmen"
+  },
+  {
+   "id": "c038",
+   "start": 137.153,
+   "end": 138.813,
+   "text": "Open the trust ledger.",
+   "chapter": 6,
+   "speaker": "Carmen"
+  },
+  {
+   "id": "c039",
+   "start": 139.263,
+   "end": 143.993,
+   "text": "The $20,000 is there under Birchmount, marked not yet banked.",
+   "chapter": 6,
+   "speaker": "Carmen"
+  },
+  {
+   "id": "c040",
+   "start": 144.043,
+   "end": 147.233,
+   "text": "Last, add it to a bank deposit slip for Monday.",
+   "chapter": 6,
+   "speaker": "Carmen"
+  },
+  {
+   "id": "c041",
+   "start": 147.623,
+   "end": 149.973,
+   "text": "Our policy is the next business day.",
+   "chapter": 6,
+   "speaker": "Carmen"
+  },
+  {
+   "id": "c042",
+   "start": 150.183,
+   "end": 154.413,
+   "text": "Your regulator sets the legal deadline, so check what it is where you work.",
+   "chapter": 6,
+   "speaker": "Carmen"
+  },
+  {
+   "id": "c043",
+   "start": 154.663,
+   "end": 156.733,
+   "text": "Tonight, the cheque goes in the safe.",
+   "chapter": 6,
+   "speaker": "Carmen"
+  },
+  {
+   "id": "c044",
+   "start": 157.493,
+   "end": 159.543,
+   "text": "So that's a deposit.",
+   "chapter": 7,
+   "speaker": "Carmen"
+  },
+  {
+   "id": "c045",
+   "start": 160.213,
+   "end": 161.723,
+   "text": "Record it the day it arrives.",
+   "chapter": 7,
+   "speaker": "Carmen"
+  },
+  {
+   "id": "c046",
+   "start": 162.073,
+   "end": 164.523,
+   "text": "Record who is actually holding it.",
+   "chapter": 7,
+   "speaker": "Carmen"
+  },
+  {
+   "id": "c047",
+   "start": 164.593,
+   "end": 167.723,
+   "text": "And record the amount that actually came in.",
+   "chapter": 7,
+   "speaker": "Carmen"
+  },
+  {
+   "id": "c048",
+   "start": 167.933,
+   "end": 171.923,
+   "text": "Next, you'll record one yourself, and I'll be right beside you.",
+   "chapter": 7,
+   "speaker": "Carmen"
+  }
+ ]
+}

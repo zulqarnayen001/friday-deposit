@@ -1,0 +1,116 @@
+{
+ "cues": [
+  {
+   "id": "c001",
+   "start": 0.35,
+   "end": 4.6,
+   "text": "If you learned to record deposits before release 12.4,",
+   "speaker": "Carmen"
+  },
+  {
+   "id": "c002",
+   "start": 4.87,
+   "end": 8.02,
+   "text": "two things on the Add deposit screen have changed.",
+   "speaker": "Carmen"
+  },
+  {
+   "id": "c003",
+   "start": 8.36,
+   "end": 11.67,
+   "text": "First, the question about who holds the money.",
+   "speaker": "Carmen"
+  },
+  {
+   "id": "c004",
+   "start": 11.96,
+   "end": 15.2,
+   "text": "It used to be a tick box tucked under More options,",
+   "speaker": "Carmen"
+  },
+  {
+   "id": "c005",
+   "start": 15.22,
+   "end": 16.67,
+   "text": "and it was easy to miss.",
+   "speaker": "Carmen"
+  },
+  {
+   "id": "c006",
+   "start": 17.06,
+   "end": 21.69,
+   "text": "Now it's the first thing on the form, and you have to answer it before you can save.",
+   "speaker": "Carmen"
+  },
+  {
+   "id": "c007",
+   "start": 22.08,
+   "end": 23.96,
+   "text": "There's a new choice as well.",
+   "speaker": "Carmen"
+  },
+  {
+   "id": "c008",
+   "start": 24.29,
+   "end": 27.54,
+   "text": "If a title or escrow company is holding the deposit,",
+   "speaker": "Carmen"
+  },
+  {
+   "id": "c009",
+   "start": 27.73,
+   "end": 30.14,
+   "text": "you can say so, and type their name.",
+   "speaker": "Carmen"
+  },
+  {
+   "id": "c010",
+   "start": 30.47,
+   "end": 32.44,
+   "text": "Second, the amount.",
+   "speaker": "Carmen"
+  },
+  {
+   "id": "c011",
+   "start": 32.97,
+   "end": 35.82,
+   "text": "If you enter less than the contract's deposit,",
+   "speaker": "Carmen"
+  },
+  {
+   "id": "c012",
+   "start": 35.98,
+   "end": 38.93,
+   "text": "Back Office now tells you how much is still outstanding,",
+   "speaker": "Carmen"
+  },
+  {
+   "id": "c013",
+   "start": 38.95,
+   "end": 42.34,
+   "text": "and offers to let the agent and the broker know.",
+   "speaker": "Carmen"
+  },
+  {
+   "id": "c014",
+   "start": 42.65,
+   "end": 45.0,
+   "text": "Everything else works the way it did.",
+   "speaker": "Carmen"
+  },
+  {
+   "id": "c015",
+   "start": 45.29,
+   "end": 48.2,
+   "text": "If you'd like two minutes of practice on the new screen,",
+   "speaker": "Carmen"
+  },
+  {
+   "id": "c016",
+   "start": 48.33,
+   "end": 50.16,
+   "text": "it's right below this video.",
+   "speaker": "Carmen"
+  }
+ ]
+}

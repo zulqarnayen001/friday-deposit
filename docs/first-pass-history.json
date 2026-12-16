@@ -1,0 +1,164 @@
+{
+ "note": "Every run of tools/first_pass.py, oldest first. Written by the tool; never edited by hand.",
+ "runs": [
+  {
+   "run_at": "2026-12-14T19:26:41",
+   "run_at_text": "Dec 14, 2026 at 19:26",
+   "counts": {
+    "checks": 13,
+    "pass": 9,
+    "flag": 1,
+    "not_run": 3
+   },
+   "flags": [
+    {
+     "id": "fbd68ee9b2",
+     "check": "Sentence case headings",
+     "evidence": "\"Record Friday's deposit with Carmen\" (course.html)"
+    },
+    {
+     "id": "b002236303",
+     "check": "Sentence case headings",
+     "evidence": "\"The new Add deposit screen\" (course.html)"
+    }
+   ]
+  },
+  {
+   "run_at": "2026-12-14T19:58:50",
+   "run_at_text": "Dec 14, 2026 at 19:58",
+   "counts": {
+    "checks": 13,
+    "pass": 10,
+    "flag": 0,
+    "not_run": 3
+   },
+   "flags": []
+  },
+  {
+   "run_at": "2026-12-14T20:53:09",
+   "run_at_text": "Dec 14, 2026 at 20:53",
+   "counts": {
+    "checks": 13,
+    "pass": 13,
+    "flag": 0,
+    "not_run": 0
+   },
+   "flags": []
+  },
+  {
+   "run_at": "2026-12-14T20:59:59",
+   "run_at_text": "Dec 14, 2026 at 20:59",
+   "counts": {
+    "checks": 13,
+    "pass": 12,
+    "flag": 1,
+    "not_run": 0
+   },
+   "flags": [
+    {
+     "id": "5acd300583",
+     "check": "Sentence case headings",
+     "evidence": "\"Change 1: step 3, Choose who holds the deposit\" (current.html)"
+    },
+    {
+     "id": "50445f0740",
+     "check": "Sentence case headings",
+     "evidence": "\"Change 2: step 4, Enter the amount received\" (current.html)"
+    }
+   ]
+  },
+  {
+   "run_at": "2026-12-14T21:04:04",
+   "run_at_text": "Dec 14, 2026 at 21:04",
+   "counts": {
+    "checks": 13,
+    "pass": 13,
+    "flag": 0,
+    "not_run": 0
+   },
+   "flags": []
+  },
+  {
+   "run_at": "2026-12-14T21:54:27",
+   "run_at_text": "Dec 14, 2026 at 21:54",
+   "counts": {
+    "checks": 13,
+    "pass": 13,
+    "flag": 0,
+    "not_run": 0
+   },
+   "flags": []
+  },
+  {
+   "run_at": "2026-12-14T22:33:07",
+   "run_at_text": "Dec 14, 2026 at 22:33",
+   "counts": {
+    "checks": 13,
+    "pass": 13,
+    "flag": 0,
+    "not_run": 0
+   },
+   "flags": []
+  },
+  {
+   "run_at": "2026-12-16T05:11:33",
+   "run_at_text": "Dec 16, 2026 at 05:11",
+   "counts": {
+    "checks": 13,
+    "pass": 12,
+    "flag": 1,
+    "not_run": 0
+   },
+   "flags": [
+    {
+     "id": "d56b02df42",
+     "check": "Colours used are from the token list",
+     "evidence": "#536c5d in site.css"
+    },
+    {
+     "id": "a4d133f7b9",
+     "check": "Colours used are from the token list",
+     "evidence": "#b2e6c4 in site.css"
+    },
+    {
+     "id": "ff2b254c3f",
+     "check": "Colours used are from the token list",
+     "evidence": "#d6ebdd in site.css"
+    }
+   ]
+  },
+  {
+   "run_at": "2026-12-16T05:11:55",
+   "run_at_text": "Dec 16, 2026 at 05:11",
+   "counts": {
+    "checks": 13,
+    "pass": 13,
+    "flag": 0,
+    "not_run": 0
+   },
+   "flags": []
+  },
+  {
+   "run_at": "2026-12-16T09:15:08",
+   "run_at_text": "Dec 16, 2026 at 09:15",
+   "counts": {
+    "checks": 13,
+    "pass": 13,
+    "flag": 0,
+    "not_run": 0
+   },
+   "flags": []
+  },
+  {
+   "run_at": "2026-12-16T09:53:04",
+   "run_at_text": "Dec 16, 2026 at 09:53",
+   "counts": {
+    "checks": 13,
+    "pass": 13,
+    "flag": 0,
+    "not_run": 0
+   },
+   "flags": []
+  }
+ ]
+}

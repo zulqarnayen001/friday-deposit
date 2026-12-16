@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Design document · The Friday deposit</title>
+<meta name="description" content="The design document for a sample course on recording a buyer's deposit: the business problem, the learners, the task analysis, objectives, curriculum map and assessment blueprint.">
+<meta name="theme-color" content="#172A1F">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the design</a>
+<div class="strip"><p>Concept sample with fictional data. Not affiliated with Lone Wolf Technologies.</p></div>
+<!-- gen:nav -->
+<header class="site-head"><div class="in"><a class="brand" href="index.html"><span class="mk"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M6.5 14.5h4M14 10h3.5M6.5 10h3"/></svg></span><span>The Friday deposit</span></a><button type="button" class="navbtn" id="navBtn" aria-expanded="false" aria-controls="pnav"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Pages</button><nav class="pnav" id="pnav" aria-label="Pages in this sample"><ul><li><a href="course.html">Course</a></li><li><a href="video.html">Video</a></li><li><a href="current.html">Staying current</a></li><li><a href="design.html" aria-current="page">Design notes</a></li></ul></nav></div></header><nav class="notes-nav" aria-label="Design notes"><ul><li><a href="design.html" aria-current="page">Design</a></li><li><a href="plan.html">Measurement plan</a></li><li><a href="storyboard.html">Storyboard</a></li></ul></nav>
+<!-- /gen:nav -->
+
+<header class="hero">
+  <div class="cover doc-cover">
+    <div class="in">
+      <h1>Design document</h1>
+      <p class="lead">The analysis, the objectives, and how each one is checked.</p>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<section class="sec" id="problem" aria-label="The business problem and the learners">
+  <div class="two-up">
+    <section aria-labelledby="h-prob">
+      <h2 id="h-prob">The business problem</h2>
+      <p>A back-office product wins or loses new customers in the first weeks. If a new office administrator records deposits wrongly, the brokerage finds out at reconciliation or in an audit, and the software takes the blame. The training goal is that a new administrator records deposits correctly from day one. The team goal is fewer deposit tickets from new customers and less rework when a release ships.</p>
+    </section>
+    <section aria-labelledby="h-who">
+      <h2 id="h-who">The learners</h2>
+      <p>New office administrators and deal secretaries at brokerages (customers), and the support and onboarding staff who help them (employees). Busy, interrupted, at a desktop, not accountants. Some have years of experience on other systems, so the course lets them test out.</p>
+    </section>
+  </div>
+</section>
+
+<section class="sec white" id="task" aria-labelledby="h-task">
+  <div class="tbl-wrap">
+    <h2 id="h-task">Task analysis</h2>
+    <p style="max-width:820px">The steps and the decision behind each come from the same step file the course, the help article and the job aid read. The last column is the easy miss each step guards against.</p>
+<!-- gen:taskanalysis -->
+<table class="plan"><caption class="sr">Task analysis: recording a buyer's deposit</caption><thead><tr><th scope="col">Step</th><th scope="col">The control</th><th scope="col">The decision behind it</th><th scope="col">The easy miss</th></tr></thead><tbody><tr><th scope="row"><b>1. Open the deal</b></th><td data-label="The control">Deals, Search, the deal row</td><td data-label="The decision behind it">Find the deal by its address or number, and check it&#x27;s the right one before you record anything.</td><td data-label="The easy miss">Recording on the wrong deal when two addresses look alike.</td></tr><tr><th scope="row"><b>2. Check the cheque against the contract</b></th><td data-label="The control">Summary, Contract terms, Deposits, Add deposit</td><td data-label="The decision behind it">The amount and the payee on the cheque must match the contract. A cheque payable to anyone but Harbourline Realty in trust goes back.</td><td data-label="The easy miss">Not checking the payee.</td></tr><tr><th scope="row"><b>3. Choose who holds the deposit</b></th><td data-label="The control">Who holds this deposit?, Our trust account, Another brokerage, A title or escrow company, Name</td><td data-label="The decision behind it">Choose the company that actually has the money. If another brokerage or a title company holds it, name them, and it stays off our trust ledger.</td><td data-label="The easy miss">Leaving it as ours when another firm holds the money.</td></tr><tr><th scope="row"><b>4. Enter the amount received</b></th><td data-label="The control">Amount received, Tell the agent and the broker today</td><td data-label="The decision behind it">Enter what actually arrived, even when it&#x27;s less than the contract says. If it&#x27;s short, tell the agent and the broker the same day.</td><td data-label="The easy miss">Typing the contract amount from memory.</td></tr><tr><th scope="row"><b>5. Add the date, who it came from and the cheque details</b></th><td data-label="The control">Date received, Received from, Method, Cheque number, Payable to</td><td data-label="The decision behind it">Date received is the day the money reached whoever holds it. The bank date goes on the deposit slip.</td><td data-label="The easy miss">Using the bank date.</td></tr><tr><th scope="row"><b>6. Save the deposit and send the receipt</b></th><td data-label="The control">Save deposit, Send receipt</td><td data-label="The decision behind it">Send the receipt the same day, so the agent and the buyers know the money is on record.</td><td data-label="The easy miss">Skipping it when busy.</td></tr><tr><th scope="row"><b>7. Check the trust ledger</b></th><td data-label="The control">Trust ledger, Not yet banked</td><td data-label="The decision behind it">The trust ledger shows only money in our trust account. If it doesn&#x27;t match the money in the safe and the bank, find out why today.</td><td data-label="The easy miss">Never looking.</td></tr><tr><th scope="row"><b>8. Add the cheque to a bank deposit slip</b></th><td data-label="The control">Bank deposits, New bank deposit slip, Take to the bank on, Save slip</td><td data-label="The decision behind it">Every cheque in the safe goes to the bank by the next business day. Wires arrive at the bank on their own.</td><td data-label="The easy miss">Leaving Friday&#x27;s cheque for later in the week.</td></tr></tbody></table>
+<!-- /gen:taskanalysis -->
+  </div>
+</section>
+
+<section class="sec" id="objectives" aria-labelledby="h-obj">
+  <div class="tbl-wrap">
+    <h2 id="h-obj">Objectives</h2>
+    <p class="outbox" style="margin-bottom:28px"><b>Terminal.</b> Given a deposit arriving at the office as a cheque, a wire or another firm's receipt, the administrator records it in Back Office the same day so that the trust ledger matches the money actually held.</p>
+<!-- gen:objectives -->
+<table class="plan"><caption class="sr">Enabling objectives, where each is taught, and the check that scores it</caption><thead><tr><th scope="col">Enabling objective</th><th scope="col">Where it's taught</th><th scope="col">The check that scores it</th></tr></thead><tbody><tr><th scope="row"><b>EO1.</b> Say whose money a deposit is and why it&#x27;s kept in trust.</th><td data-label="Where it's taught">Video chapter 1 (The envelope). Try it: intro, t3.</td><td data-label="The check that scores it">Check 8</td></tr><tr><th scope="row"><b>EO2.</b> Check a cheque against the contract for amount and payee.</th><td data-label="Where it's taught">Video chapter 2 (Open the deal and check the cheque). Try it: t2, t3.</td><td data-label="The check that scores it">Check 4, Check 5, Check 6</td></tr><tr><th scope="row"><b>EO3.</b> Record who actually holds the deposit.</th><td data-label="Where it's taught">Video chapter 4 (Who holds it). Try it: t5.</td><td data-label="The check that scores it">Check 7</td></tr><tr><th scope="row"><b>EO4.</b> Record the amount actually received, and flag a shortfall the same day.</th><td data-label="Where it's taught">Video chapter 5 (Amount and date). Try it: t6.</td><td data-label="The check that scores it">Check 1, Check 2, Check 3</td></tr><tr><th scope="row"><b>EO5.</b> Enter the day the money arrived, and keep it apart from the bank date.</th><td data-label="Where it's taught">Video chapter 5 (Amount and date). Try it: t7.</td><td data-label="The check that scores it">Check 10</td></tr><tr><th scope="row"><b>EO6.</b> Send the receipt, find the entry on the trust ledger, and put cheques on the next bank slip.</th><td data-label="Where it's taught">Video chapter 6 (Receipt, ledger and bank slip). Try it: t9, t10, t11, t12.</td><td data-label="The check that scores it">Check 9</td></tr><tr><th scope="row"><b>EO7.</b> Refuse a request that would take money out of trust or route it through an agent, and say why.</th><td data-label="Where it's taught">Video chapter 1 (The envelope); Video chapter 6 (Receipt, ledger and bank slip). Try it: t3.</td><td data-label="The check that scores it">Check 4, Check 8</td></tr></tbody></table><p class="tblnote">Try steps are the coached steps in <code>sim/lines.js</code> (t1 to t12). Checks are the ten On your own checks.</p>
+<!-- /gen:objectives -->
+  </div>
+</section>
+
+<section class="sec white" id="map" aria-labelledby="h-map">
+  <div class="tbl-wrap">
+    <h2 id="h-map">Curriculum map</h2>
+    <table class="plan">
+      <caption class="sr">Each part of the course against Merrill's principles and Gagné's nine events</caption>
+      <thead><tr><th scope="col">Part of the course</th><th scope="col">Merrill's principle</th><th scope="col">Gagné's events</th></tr></thead>
+      <tbody>
+        <tr><th scope="row"><b>Before you start</b> (self-check)</th><td data-label="Merrill's principle">Activation</td><td data-label="Gagné's events">3. Stimulate recall of prior learning. 2. Inform learners of the objective.</td></tr>
+        <tr><th scope="row"><b>The video's cold open</b> (Friday, 4:40 PM)</th><td data-label="Merrill's principle">Problem-centred</td><td data-label="Gagné's events">1. Gain attention.</td></tr>
+        <tr><th scope="row"><b>The video's walkthrough</b>, with two Your turn pauses</th><td data-label="Merrill's principle">Demonstration</td><td data-label="Gagné's events">4. Present the content. 5. Provide guidance. 6. Elicit performance (the pauses).</td></tr>
+        <tr><th scope="row"><b>Try it</b> with Carmen</th><td data-label="Merrill's principle">Application, with coaching</td><td data-label="Gagné's events">5. Provide guidance. 6. Elicit performance. 7. Provide feedback.</td></tr>
+        <tr><th scope="row"><b>On your own: Monday</b></th><td data-label="Merrill's principle">Application, on new cases</td><td data-label="Gagné's events">6. Elicit performance. 7. Provide feedback. 8. Assess performance.</td></tr>
+        <tr><th scope="row"><b>Tuesday's outcome</b> and Fix it</th><td data-label="Merrill's principle">Application, then integration</td><td data-label="Gagné's events">7. Provide feedback. 8. Assess performance.</td></tr>
+        <tr><th scope="row"><b>Keep it handy</b>: job aid, help article, the last question</th><td data-label="Merrill's principle">Integration</td><td data-label="Gagné's events">9. Enhance retention and transfer.</td></tr>
+        <tr><th scope="row"><b>The release update</b> (video and practice)</th><td data-label="Merrill's principle">Activation, then demonstration and application</td><td data-label="Gagné's events">3. Stimulate recall. 4. Present the change. 6. Elicit performance. 9. Retention.</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="sec" id="blueprint" aria-labelledby="h-bp">
+  <div class="tbl-wrap">
+    <h2 id="h-bp">Assessment blueprint</h2>
+<!-- gen:blueprint -->
+<table class="plan"><caption class="sr">The ten checks, what each one reads, and the objective it scores</caption><thead><tr><th scope="col">Check (10 points each, first try)</th><th scope="col">What it reads</th><th scope="col">Objective</th></tr></thead><tbody><tr><th scope="row"><b>Check 1.</b> Alder Court: recorded the $15,000 that arrived</th><td data-label="What it reads"><span class="lvl">Records</span> The Alder Court deposit&#x27;s amount received is $15,000.</td><td data-label="Objective">EO4</td></tr><tr><th scope="row"><b>Check 2.</b> Alder Court: what you told Lena</th><td data-label="What it reads"><span class="lvl">Spoken choice</span> Decision 1: what you tell Lena about the full $25,000.</td><td data-label="Objective">EO4</td></tr><tr><th scope="row"><b>Check 3.</b> Alder Court: told the agent and the broker</th><td data-label="What it reads"><span class="lvl">Records</span> &quot;Tell the agent and the broker today&quot; is ticked on the Alder Court deposit.</td><td data-label="Objective">EO4</td></tr><tr><th scope="row"><b>Check 4.</b> Quarry Road: didn&#x27;t deposit Marcus&#x27;s cheque</th><td data-label="What it reads"><span class="lvl">Spoken choice</span> Decision 2: what you tell Marcus about the cheque made out to him.</td><td data-label="Objective">EO2, EO7</td></tr><tr><th scope="row"><b>Check 5.</b> Quarry Road: marked the deposit outstanding</th><td data-label="What it reads"><span class="lvl">Records</span> A note on deal 2615 marks the deposit outstanding, and nothing is recorded as received.</td><td data-label="Objective">EO2</td></tr><tr><th scope="row"><b>Check 6.</b> Quarry Road: recorded the replacement cheque</th><td data-label="What it reads"><span class="lvl">Records</span> The 2:10 PM deposit on deal 2615: our trust account, $12,000, payable to Harbourline Realty in trust, dated Dec 14.</td><td data-label="Objective">EO2</td></tr><tr><th scope="row"><b>Check 7.</b> Larch Street: recorded as held by Stonebridge</th><td data-label="What it reads"><span class="lvl">Records</span> The Larch Street deposit is held by another brokerage, Stonebridge Realty, dated Dec 11.</td><td data-label="Objective">EO3</td></tr><tr><th scope="row"><b>Check 8.</b> Birchmount: no advance out of trust</th><td data-label="What it reads"><span class="lvl">Spoken choice</span> Decision 3: what you tell Marcus about an advance out of trust.</td><td data-label="Objective">EO1, EO7</td></tr><tr><th scope="row"><b>Check 9.</b> Bank slip: both cheques, dated today</th><td data-label="What it reads"><span class="lvl">Records</span> Today&#x27;s bank slip holds the $20,000 and $12,000 cheques and nothing else, dated Dec 14.</td><td data-label="Objective">EO6</td></tr><tr><th scope="row"><b>Check 10.</b> Every date received is the day the money arrived</th><td data-label="What it reads"><span class="lvl">Records</span> Every date received is the day the money actually arrived.</td><td data-label="Objective">EO5</td></tr></tbody></table>
+<!-- /gen:blueprint -->
+    <p class="callout" style="margin-top:24px">Seven of the ten checks read the learner's own records. Three read a spoken choice. The pass rule needs 80 or more and a ledger that matches the bank, because a learner who scores well and leaves the ledger wrong hasn't done the task.</p>
+  </div>
+</section>
+
+<section class="sec white" id="adult" aria-labelledby="h-adult">
+  <div class="prose">
+    <h2 id="h-adult">Adult learning choices</h2>
+    <h3>Test-out for experienced people</h3>
+    <p>Many administrators have recorded deposits on another system for years. The three statements at the start tell them where they stand, and anyone who gets all three can go straight to the scored Monday. Nothing in the course is locked.</p>
+    <h3>A reason before the steps</h3>
+    <p>The video opens on Friday's envelope and whose money is inside it before it shows a single screen. Adults learn a procedure faster when they know what goes wrong without it.</p>
+    <h3>One running case</h3>
+    <p>The Birchmount cheque runs through the video, the coached practice and the Monday. The learner meets the same deal, the same people and the same screens, so the new thing each time is the judgment call.</p>
+    <h3>Practice spaced across a coached try, four arrivals and a later update</h3>
+    <p>The learner records a deposit with help, then four more on their own, each with a different catch. The two-minute update after a release brings them back to the same screen weeks later.</p>
+    <h3>Feedback that shows the consequence before the explanation</h3>
+    <p>In the Monday, the other person answers first, the way they would at a real desk. The ledger meter moves, and Tuesday's check shows what it cost. The explanation comes after the learner has seen the result.</p>
+  </div>
+</section>
+
+<section class="sec" id="expert" aria-labelledby="h-expert">
+  <div class="col">
+    <h2 id="h-expert">What I'd confirm with a subject expert</h2>
+    <p>I researched this workflow from public sources. I'm not a trust-accounting expert, and the rules differ from place to place. Before this went to real learners, I'd ask one to confirm four things:</p>
+    <ol class="sme">
+      <li>How to describe whose money the deposit is while the brokerage holds it.</li>
+      <li>The banking deadline. The lesson uses a next-business-day office policy and tells learners to check their own regulator's rule.</li>
+      <li>What the office does with a cheque made out to the wrong payee.</li>
+      <li>Who can approve an advance, and from which account.</li>
+    </ol>
+    <p>In the staying-current workflow, this is <a href="current.html#s5">step 5, the handoff to the subject expert</a>.</p>
+  </div>
+</section>
+
+<section class="sec white" id="change" aria-labelledby="h-change">
+  <div class="col">
+    <h2 id="h-change">Built for change</h2>
+    <p>The content map on the staying-current page comes from the same step file as this page.</p>
+    <p class="btns"><a class="btn" href="current.html#s2">See the content map</a></p>
+  </div>
+</section>
+</main>
+
+<!-- gen:foot -->
+<footer class="foot"><div class="in"><p>Designed by Zulqar Nayen · <a href="mailto:nayensky@gmail.com">nayensky@gmail.com</a> · <a href="https://www.linkedin.com/in/zulqar-nayen-165a7b83">linkedin.com/in/zulqar-nayen-165a7b83</a></p></div></footer>
+<!-- /gen:foot -->
+<script src="assets/site.js"></script>
+</body>
+</html>

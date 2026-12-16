@@ -1,0 +1,22 @@
+{
+  "fbd68ee9b2": {
+    "resolution": "False alarm. The heading check read the possessive in \"Friday's\" as an extra capital. I fixed the check and ran it again.",
+    "by": "ZN",
+    "date": "Dec 14, 2026"
+  },
+  "b002236303": {
+    "resolution": "False alarm. \"Add deposit\" is the name of a screen, so its capital stays. I taught the check to skip screen names.",
+    "by": "ZN",
+    "date": "Dec 14, 2026"
+  },
+  "5acd300583": {
+    "resolution": "Fixed. The step name after the colon now starts with a small letter.",
+    "by": "ZN",
+    "date": "Dec 14, 2026"
+  },
+  "50445f0740": {
+    "resolution": "Fixed. The step name after the colon now starts with a small letter.",
+    "by": "ZN",
+    "date": "Dec 14, 2026"
+  }
+}

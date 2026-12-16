@@ -1,0 +1,58 @@
+{
+ "pauses": [
+  {
+   "id": "yt1",
+   "time": 72.64,
+   "hotspot": {
+    "x": 23.18,
+    "y": 27.59,
+    "w": 7.29,
+    "h": 5.74
+   },
+   "question": "Your turn. Where do you go next to record this cheque?",
+   "options": [
+    {
+     "text": "The Deposits tab",
+     "correct": true
+    },
+    {
+     "text": "The Commission tab",
+     "correct": false
+    },
+    {
+     "text": "Bank deposits in the menu",
+     "correct": false
+    }
+   ],
+   "right": "Yes. A deposit is recorded on the deal, on its Deposits tab.",
+   "wrong": "Not there. A deposit is recorded on the deal itself, on its Deposits tab."
+  },
+  {
+   "id": "yt2",
+   "time": 86.39,
+   "hotspot": {
+    "x": 26.67,
+    "y": 32.78,
+    "w": 15.16,
+    "h": 8.52
+   },
+   "question": "Your turn. This cheque came to our office. Who holds the money?",
+   "options": [
+    {
+     "text": "A title or escrow company",
+     "correct": false
+    },
+    {
+     "text": "Our trust account",
+     "correct": true
+    },
+    {
+     "text": "Another brokerage",
+     "correct": false
+    }
+   ],
+   "right": "Yes. The cheque is in our office, so we hold it in our trust account.",
+   "wrong": "Not this time. The cheque is in our office, so we hold it in our trust account."
+  }
+ ]
+}

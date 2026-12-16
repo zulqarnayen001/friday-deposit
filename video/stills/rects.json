@@ -1,0 +1,3735 @@
+{
+ "deals": {
+  "state": "deals",
+  "rel": "12.4",
+  "size": [
+   1920,
+   1080
+  ],
+  "controls": {
+   "help": {
+    "box": [
+     1572,
+     11,
+     121,
+     50
+    ],
+    "behind": false
+   },
+   "nav:deals": {
+    "box": [
+     14,
+     136,
+     234,
+     64
+    ],
+    "behind": false
+   },
+   "nav:ledger": {
+    "box": [
+     14,
+     206,
+     234,
+     64
+    ],
+    "behind": false
+   },
+   "nav:bank": {
+    "box": [
+     14,
+     276,
+     234,
+     64
+    ],
+    "behind": false
+   },
+   "nav:reports": {
+    "box": [
+     14,
+     346,
+     234,
+     64
+    ],
+    "behind": false
+   },
+   "search": {
+    "box": [
+     294,
+     275,
+     728,
+     62
+    ],
+    "behind": false
+   },
+   "deal:2607": {
+    "box": [
+     295,
+     412,
+     1592,
+     78
+    ],
+    "behind": false
+   },
+   "deal:2609": {
+    "box": [
+     295,
+     492,
+     1592,
+     78
+    ],
+    "behind": false
+   },
+   "deal:2611": {
+    "box": [
+     295,
+     571,
+     1592,
+     78
+    ],
+    "behind": false
+   },
+   "deal:2612": {
+    "box": [
+     295,
+     651,
+     1592,
+     78
+    ],
+    "behind": false
+   },
+   "deal:2614": {
+    "box": [
+     295,
+     731,
+     1592,
+     78
+    ],
+    "behind": false
+   },
+   "deal:2615": {
+    "box": [
+     295,
+     811,
+     1592,
+     78
+    ],
+    "behind": false
+   },
+   "deal:2616": {
+    "box": [
+     295,
+     891,
+     1592,
+     78
+    ],
+    "behind": false
+   },
+   "deal:2618": {
+    "box": [
+     295,
+     970,
+     1592,
+     78
+    ],
+    "behind": false
+   }
+  },
+  "regions": {}
+ },
+ "deals_search": {
+  "state": "deals_search",
+  "rel": "12.4",
+  "size": [
+   1920,
+   1080
+  ],
+  "controls": {
+   "help": {
+    "box": [
+     1572,
+     11,
+     121,
+     50
+    ],
+    "behind": false
+   },
+   "nav:deals": {
+    "box": [
+     14,
+     136,
+     234,
+     64
+    ],
+    "behind": false
+   },
+   "nav:ledger": {
+    "box": [
+     14,
+     206,
+     234,
+     64
+    ],
+    "behind": false
+   },
+   "nav:bank": {
+    "box": [
+     14,
+     276,
+     234,
+     64
+    ],
+    "behind": false
+   },
+   "nav:reports": {
+    "box": [
+     14,
+     346,
+     234,
+     64
+    ],
+    "behind": false
+   },
+   "search": {
+    "box": [
+     294,
+     275,
+     728,
+     62
+    ],
+    "behind": false
+   },
+   "deal:2611": {
+    "box": [
+     295,
+     412,
+     1592,
+     78
+    ],
+    "behind": false
+   }
+  },
+  "regions": {}
+ },
+ "deal_summary": {
+  "state": "deal_summary",
+  "rel": "12.4",
+  "size": [
+   1920,
+   1080
+  ],
+  "controls": {
+   "help": {
+    "box": [
+     1572,
+     11,
+     121,
+     50
+    ],
+    "behind": false
+   },
+   "nav:deals": {
+    "box": [
+     14,
+     136,
+     234,
+     64
+    ],
+    "behind": false
+   },
+   "nav:ledger": {
+    "box": [
+     14,
+     206,
+     234,
+     64
+    ],
+    "behind": false
+   },
+   "nav:bank": {
+    "box": [
+     14,
+     276,
+     234,
+     64
+    ],
+    "behind": false
+   },
+   "nav:reports": {
+    "box": [
+     14,
+     346,
+     234,
+     64
+    ],
+    "behind": false
+   },
+   "back": {
+    "box": [
+     286,
+     136,
+     112,
+     50
+    ],
+    "behind": false
+   },
+   "tab:summary": {
+    "box": [
+     294,
+     298,
+     148,
+     62
+    ],
+    "behind": false
+   },
+   "tab:deposits": {
+    "box": [
+     445,
+     298,
+     140,
+     62
+    ],
+    "behind": false
+   },
+   "tab:commission": {
+    "box": [
+     588,
+     298,
+     178,
+     62
+    ],
+    "behind": false
+   },
+   "tab:documents": {
+    "box": [
+     769,
+     298,
+     169,
+     62
+    ],
+    "behind": false
+   }
+  },
+  "regions": {
+   "terms": [
+    1046,
+    382,
+    843,
+    284
+   ]
+  }
+ },
+ "deal_deposits_empty": {
+  "state": "deal_deposits_empty",
+  "rel": "12.4",
+  "size": [
+   1920,
+   1080
+  ],
+  "controls": {
+   "help": {
+    "box": [
+     1572,
+     11,
+     121,
+     50
+    ],
+    "behind": false
+   },
+   "nav:deals": {
+    "box": [
+     14,
+     136,
+     234,
+     64
+    ],
+    "behind": false
+   },
+   "nav:ledger": {
+    "box": [
+     14,
+     206,
+     234,
+     64
+    ],
+    "behind": false
+   },
+   "nav:bank": {
+    "box": [
+     14,
+     276,
+     234,
+     64
+    ],
+    "behind": false
+   },
+   "nav:reports": {
+    "box": [
+     14,
+     346,
+     234,
+     64
+    ],
+    "behind": false
+   },
+   "back": {
+    "box": [
+     286,
+     136,
+     112,
+     50
+    ],
+    "behind": false
+   },
+   "tab:summary": {
+    "box": [
+     294,
+     298,
+     148,
+     62
+    ],
+    "behind": false
+   },
+   "tab:deposits": {
+    "box": [
+     445,
+     298,
+     140,
+     62
+    ],
+    "behind": false
+   },
+   "tab:commission": {
+    "box": [
+     588,
+     298,
+     178,
+     62
+    ],
+    "behind": false
+   },
+   "tab:documents": {
+    "box": [
+     769,
+     298,
+     169,
+     62
+    ],
+    "behind": false
+   },
+   "adddep": {
+    "box": [
+     294,
+     556,
+     224,
+     59
+    ],
+    "behind": false
+   },
+   "addnote": {
+    "box": [
+     541,
+     560,
+     171,
+     50
+    ],
+    "behind": false
+   }
+  },
+  "regions": {
+   "depsum": [
+    294,
+    382,
+    1595,
+    65
+   ]
+  }
+ },
+ "dlg_empty": {
+  "state": "dlg_empty",
+  "rel": "12.4",
+  "size": [
+   1920,
+   1080
+  ],
+  "controls": {
+   "help": {
+    "box": [
+     1572,
+     11,
+     121,
+     50
+    ],
+    "behind": true
+   },
+   "nav:deals": {
+    "box": [
+     14,
+     136,
+     234,
+     64
+    ],
+    "behind": true
+   },
+   "nav:ledger": {
+    "box": [
+     14,
+     206,
+     234,
+     64
+    ],
+    "behind": true
+   },
+   "nav:bank": {
+    "box": [
+     14,
+     276,
+     234,
+     64
+    ],
+    "behind": true
+   },
+   "nav:reports": {
+    "box": [
+     14,
+     346,
+     234,
+     64
+    ],
+    "behind": true
+   },
+   "back": {
+    "box": [
+     286,
+     136,
+     112,
+     50
+    ],
+    "behind": true
+   },
+   "tab:summary": {
+    "box": [
+     294,
+     298,
+     148,
+     62
+    ],
+    "behind": true
+   },
+   "tab:deposits": {
+    "box": [
+     445,
+     298,
+     140,
+     62
+    ],
+    "behind": true
+   },
+   "tab:commission": {
+    "box": [
+     588,
+     298,
+     178,
+     62
+    ],
+    "behind": true
+   },
+   "tab:documents": {
+    "box": [
+     769,
+     298,
+     169,
+     62
+    ],
+    "behind": true
+   },
+   "adddep": {
+    "box": [
+     294,
+     556,
+     224,
+     59
+    ],
+    "behind": true
+   },
+   "addnote": {
+    "box": [
+     541,
+     560,
+     171,
+     50
+    ],
+    "behind": true
+   },
+   "holder:ours": {
+    "box": [
+     512,
+     354,
+     291,
+     92
+    ],
+    "behind": false
+   },
+   "holder:brokerage": {
+    "box": [
+     814,
+     354,
+     291,
+     92
+    ],
+    "behind": false
+   },
+   "holder:title": {
+    "box": [
+     1117,
+     354,
+     291,
+     92
+    ],
+    "behind": false
+   },
+   "amount": {
+    "box": [
+     512,
+     501,
+     392,
+     62
+    ],
+    "behind": false
+   },
+   "date": {
+    "box": [
+     512,
+     619,
+     437,
+     62
+    ],
+    "behind": false
+   },
+   "from": {
+    "box": [
+     971,
+     619,
+     437,
+     62
+    ],
+    "behind": false
+   },
+   "method": {
+    "box": [
+     512,
+     736,
+     437,
+     62
+    ],
+    "behind": false
+   },
+   "cancel": {
+    "box": [
+     1073,
+     849,
+     128,
+     59
+    ],
+    "behind": false
+   },
+   "save": {
+    "box": [
+     1215,
+     849,
+     193,
+     59
+    ],
+    "behind": false
+   }
+  },
+  "regions": {
+   "depsum": [
+    294,
+    382,
+    1595,
+    65
+   ],
+   "holder": [
+    512,
+    315,
+    896,
+    131
+   ],
+   "dialog": [
+    484,
+    152,
+    952,
+    776
+   ]
+  }
+ },
+ "dlg_holder": {
+  "state": "dlg_holder",
+  "rel": "12.4",
+  "size": [
+   1920,
+   1080
+  ],
+  "controls": {
+   "help": {
+    "box": [
+     1572,
+     11,
+     121,
+     50
+    ],
+    "behind": true
+   },
+   "nav:deals": {
+    "box": [
+     14,
+     136,
+     234,
+     64
+    ],
+    "behind": true
+   },
+   "nav:ledger": {
+    "box": [
+     14,
+     206,
+     234,
+     64
+    ],
+    "behind": true
+   },
+   "nav:bank": {
+    "box": [
+     14,
+     276,
+     234,
+     64
+    ],
+    "behind": true
+   },
+   "nav:reports": {
+    "box": [
+     14,
+     346,
+     234,
+     64
+    ],
+    "behind": true
+   },
+   "back": {
+    "box": [
+     286,
+     136,
+     112,
+     50
+    ],
+    "behind": true
+   },
+   "tab:summary": {
+    "box": [
+     294,
+     298,
+     148,
+     62
+    ],
+    "behind": true
+   },
+   "tab:deposits": {
+    "box": [
+     445,
+     298,
+     140,
+     62
+    ],
+    "behind": true
+   },
+   "tab:commission": {
+    "box": [
+     588,
+     298,
+     178,
+     62
+    ],
+    "behind": true
+   },
+   "tab:documents": {
+    "box": [
+     769,
+     298,
+     169,
+     62
+    ],
+    "behind": true
+   },
+   "adddep": {
+    "box": [
+     294,
+     556,
+     224,
+     59
+    ],
+    "behind": true
+   },
+   "addnote": {
+    "box": [
+     541,
+     560,
+     171,
+     50
+    ],
+    "behind": true
+   },
+   "holder:ours": {
+    "box": [
+     512,
+     354,
+     291,
+     92
+    ],
+    "behind": false
+   },
+   "holder:brokerage": {
+    "box": [
+     814,
+     354,
+     291,
+     92
+    ],
+    "behind": false
+   },
+   "holder:title": {
+    "box": [
+     1117,
+     354,
+     291,
+     92
+    ],
+    "behind": false
+   },
+   "amount": {
+    "box": [
+     512,
+     501,
+     392,
+     62
+    ],
+    "behind": false
+   },
+   "date": {
+    "box": [
+     512,
+     619,
+     437,
+     62
+    ],
+    "behind": false
+   },
+   "from": {
+    "box": [
+     971,
+     619,
+     437,
+     62
+    ],
+    "behind": false
+   },
+   "method": {
+    "box": [
+     512,
+     736,
+     437,
+     62
+    ],
+    "behind": false
+   },
+   "cancel": {
+    "box": [
+     1073,
+     849,
+     128,
+     59
+    ],
+    "behind": false
+   },
+   "save": {
+    "box": [
+     1215,
+     849,
+     193,
+     59
+    ],
+    "behind": false
+   }
+  },
+  "regions": {
+   "depsum": [
+    294,
+    382,
+    1595,
+    65
+   ],
+   "holder": [
+    512,
+    315,
+    896,
+    131
+   ],
+   "dialog": [
+    484,
+    152,
+    952,
+    776
+   ]
+  }
+ },
+ "dlg_amount": {
+  "state": "dlg_amount",
+  "rel": "12.4",
+  "size": [
+   1920,
+   1080
+  ],
+  "controls": {
+   "help": {
+    "box": [
+     1572,
+     11,
+     121,
+     50
+    ],
+    "behind": true
+   },
+   "nav:deals": {
+    "box": [
+     14,
+     136,
+     234,
+     64
+    ],
+    "behind": true
+   },
+   "nav:ledger": {
+    "box": [
+     14,
+     206,
+     234,
+     64
+    ],
+    "behind": true
+   },
+   "nav:bank": {
+    "box": [
+     14,
+     276,
+     234,
+     64
+    ],
+    "behind": true
+   },
+   "nav:reports": {
+    "box": [
+     14,
+     346,
+     234,
+     64
+    ],
+    "behind": true
+   },
+   "back": {
+    "box": [
+     286,
+     136,
+     112,
+     50
+    ],
+    "behind": true
+   },
+   "tab:summary": {
+    "box": [
+     294,
+     298,
+     148,
+     62
+    ],
+    "behind": true
+   },
+   "tab:deposits": {
+    "box": [
+     445,
+     298,
+     140,
+     62
+    ],
+    "behind": true
+   },
+   "tab:commission": {
+    "box": [
+     588,
+     298,
+     178,
+     62
+    ],
+    "behind": true
+   },
+   "tab:documents": {
+    "box": [
+     769,
+     298,
+     169,
+     62
+    ],
+    "behind": true
+   },
+   "adddep": {
+    "box": [
+     294,
+     556,
+     224,
+     59
+    ],
+    "behind": true
+   },
+   "addnote": {
+    "box": [
+     541,
+     560,
+     171,
+     50
+    ],
+    "behind": true
+   },
+   "holder:ours": {
+    "box": [
+     512,
+     354,
+     291,
+     92
+    ],
+    "behind": false
+   },
+   "holder:brokerage": {
+    "box": [
+     814,
+     354,
+     291,
+     92
+    ],
+    "behind": false
+   },
+   "holder:title": {
+    "box": [
+     1117,
+     354,
+     291,
+     92
+    ],
+    "behind": false
+   },
+   "amount": {
+    "box": [
+     512,
+     501,
+     392,
+     62
+    ],
+    "behind": false
+   },
+   "date": {
+    "box": [
+     512,
+     619,
+     437,
+     62
+    ],
+    "behind": false
+   },
+   "from": {
+    "box": [
+     971,
+     619,
+     437,
+     62
+    ],
+    "behind": false
+   },
+   "method": {
+    "box": [
+     512,
+     736,
+     437,
+     62
+    ],
+    "behind": false
+   },
+   "cancel": {
+    "box": [
+     1073,
+     849,
+     128,
+     59
+    ],
+    "behind": false
+   },
+   "save": {
+    "box": [
+     1215,
+     849,
+     193,
+     59
+    ],
+    "behind": false
+   }
+  },
+  "regions": {
+   "depsum": [
+    294,
+    382,
+    1595,
+    65
+   ],
+   "holder": [
+    512,
+    315,
+    896,
+    131
+   ],
+   "dialog": [
+    484,
+    152,
+    952,
+    776
+   ]
+  }
+ },
+ "dlg_from": {
+  "state": "dlg_from",
+  "rel": "12.4",
+  "size": [
+   1920,
+   1080
+  ],
+  "controls": {
+   "help": {
+    "box": [
+     1572,
+     11,
+     121,
+     50
+    ],
+    "behind": true
+   },
+   "nav:deals": {
+    "box": [
+     14,
+     136,
+     234,
+     64
+    ],
+    "behind": true
+   },
+   "nav:ledger": {
+    "box": [
+     14,
+     206,
+     234,
+     64
+    ],
+    "behind": true
+   },
+   "nav:bank": {
+    "box": [
+     14,
+     276,
+     234,
+     64
+    ],
+    "behind": true
+   },
+   "nav:reports": {
+    "box": [
+     14,
+     346,
+     234,
+     64
+    ],
+    "behind": true
+   },
+   "back": {
+    "box": [
+     286,
+     136,
+     112,
+     50
+    ],
+    "behind": true
+   },
+   "tab:summary": {
+    "box": [
+     294,
+     298,
+     148,
+     62
+    ],
+    "behind": true
+   },
+   "tab:deposits": {
+    "box": [
+     445,
+     298,
+     140,
+     62
+    ],
+    "behind": true
+   },
+   "tab:commission": {
+    "box": [
+     588,
+     298,
+     178,
+     62
+    ],
+    "behind": true
+   },
+   "tab:documents": {
+    "box": [
+     769,
+     298,
+     169,
+     62
+    ],
+    "behind": true
+   },
+   "adddep": {
+    "box": [
+     294,
+     556,
+     224,
+     59
+    ],
+    "behind": true
+   },
+   "addnote": {
+    "box": [
+     541,
+     560,
+     171,
+     50
+    ],
+    "behind": true
+   },
+   "holder:ours": {
+    "box": [
+     512,
+     295,
+     291,
+     92
+    ],
+    "behind": false
+   },
+   "holder:brokerage": {
+    "box": [
+     814,
+     295,
+     291,
+     92
+    ],
+    "behind": false
+   },
+   "holder:title": {
+    "box": [
+     1117,
+     295,
+     291,
+     92
+    ],
+    "behind": false
+   },
+   "amount": {
+    "box": [
+     512,
+     443,
+     392,
+     62
+    ],
+    "behind": false
+   },
+   "date": {
+    "box": [
+     512,
+     560,
+     437,
+     62
+    ],
+    "behind": false
+   },
+   "from": {
+    "box": [
+     971,
+     560,
+     437,
+     62
+    ],
+    "behind": false
+   },
+   "method": {
+    "box": [
+     512,
+     677,
+     437,
+     62
+    ],
+    "behind": false
+   },
+   "chq": {
+    "box": [
+     971,
+     677,
+     437,
+     62
+    ],
+    "behind": false
+   },
+   "payable": {
+    "box": [
+     512,
+     795,
+     437,
+     62
+    ],
+    "behind": false
+   },
+   "cancel": {
+    "box": [
+     1073,
+     908,
+     128,
+     59
+    ],
+    "behind": false
+   },
+   "save": {
+    "box": [
+     1215,
+     908,
+     193,
+     59
+    ],
+    "behind": false
+   }
+  },
+  "regions": {
+   "depsum": [
+    294,
+    382,
+    1595,
+    65
+   ],
+   "holder": [
+    512,
+    256,
+    896,
+    131
+   ],
+   "dialog": [
+    484,
+    94,
+    952,
+    893
+   ]
+  }
+ },
+ "dlg_filled": {
+  "state": "dlg_filled",
+  "rel": "12.4",
+  "size": [
+   1920,
+   1080
+  ],
+  "controls": {
+   "help": {
+    "box": [
+     1572,
+     11,
+     121,
+     50
+    ],
+    "behind": true
+   },
+   "nav:deals": {
+    "box": [
+     14,
+     136,
+     234,
+     64
+    ],
+    "behind": true
+   },
+   "nav:ledger": {
+    "box": [
+     14,
+     206,
+     234,
+     64
+    ],
+    "behind": true
+   },
+   "nav:bank": {
+    "box": [
+     14,
+     276,
+     234,
+     64
+    ],
+    "behind": true
+   },
+   "nav:reports": {
+    "box": [
+     14,
+     346,
+     234,
+     64
+    ],
+    "behind": true
+   },
+   "back": {
+    "box": [
+     286,
+     136,
+     112,
+     50
+    ],
+    "behind": true
+   },
+   "tab:summary": {
+    "box": [
+     294,
+     298,
+     148,
+     62
+    ],
+    "behind": true
+   },
+   "tab:deposits": {
+    "box": [
+     445,
+     298,
+     140,
+     62
+    ],
+    "behind": true
+   },
+   "tab:commission": {
+    "box": [
+     588,
+     298,
+     178,
+     62
+    ],
+    "behind": true
+   },
+   "tab:documents": {
+    "box": [
+     769,
+     298,
+     169,
+     62
+    ],
+    "behind": true
+   },
+   "adddep": {
+    "box": [
+     294,
+     556,
+     224,
+     59
+    ],
+    "behind": true
+   },
+   "addnote": {
+    "box": [
+     541,
+     560,
+     171,
+     50
+    ],
+    "behind": true
+   },
+   "holder:ours": {
+    "box": [
+     512,
+     295,
+     291,
+     92
+    ],
+    "behind": false
+   },
+   "holder:brokerage": {
+    "box": [
+     814,
+     295,
+     291,
+     92
+    ],
+    "behind": false
+   },
+   "holder:title": {
+    "box": [
+     1117,
+     295,
+     291,
+     92
+    ],
+    "behind": false
+   },
+   "amount": {
+    "box": [
+     512,
+     443,
+     392,
+     62
+    ],
+    "behind": false
+   },
+   "date": {
+    "box": [
+     512,
+     560,
+     437,
+     62
+    ],
+    "behind": false
+   },
+   "from": {
+    "box": [
+     971,
+     560,
+     437,
+     62
+    ],
+    "behind": false
+   },
+   "method": {
+    "box": [
+     512,
+     677,
+     437,
+     62
+    ],
+    "behind": false
+   },
+   "chq": {
+    "box": [
+     971,
+     677,
+     437,
+     62
+    ],
+    "behind": false
+   },
+   "payable": {
+    "box": [
+     512,
+     795,
+     437,
+     62
+    ],
+    "behind": false
+   },
+   "cancel": {
+    "box": [
+     1073,
+     908,
+     128,
+     59
+    ],
+    "behind": false
+   },
+   "save": {
+    "box": [
+     1215,
+     908,
+     193,
+     59
+    ],
+    "behind": false
+   }
+  },
+  "regions": {
+   "depsum": [
+    294,
+    382,
+    1595,
+    65
+   ],
+   "holder": [
+    512,
+    256,
+    896,
+    131
+   ],
+   "dialog": [
+    484,
+    94,
+    952,
+    893
+   ]
+  }
+ },
+ "deposit_saved": {
+  "state": "deposit_saved",
+  "rel": "12.4",
+  "size": [
+   1920,
+   1080
+  ],
+  "controls": {
+   "help": {
+    "box": [
+     1572,
+     11,
+     121,
+     50
+    ],
+    "behind": false
+   },
+   "nav:deals": {
+    "box": [
+     14,
+     136,
+     234,
+     64
+    ],
+    "behind": false
+   },
+   "nav:ledger": {
+    "box": [
+     14,
+     206,
+     234,
+     64
+    ],
+    "behind": false
+   },
+   "nav:bank": {
+    "box": [
+     14,
+     276,
+     234,
+     64
+    ],
+    "behind": false
+   },
+   "nav:reports": {
+    "box": [
+     14,
+     346,
+     234,
+     64
+    ],
+    "behind": false
+   },
+   "back": {
+    "box": [
+     286,
+     136,
+     112,
+     50
+    ],
+    "behind": false
+   },
+   "tab:summary": {
+    "box": [
+     294,
+     298,
+     148,
+     62
+    ],
+    "behind": false
+   },
+   "tab:deposits": {
+    "box": [
+     445,
+     298,
+     140,
+     62
+    ],
+    "behind": false
+   },
+   "tab:commission": {
+    "box": [
+     588,
+     298,
+     178,
+     62
+    ],
+    "behind": false
+   },
+   "tab:documents": {
+    "box": [
+     769,
+     298,
+     169,
+     62
+    ],
+    "behind": false
+   },
+   "sendrcpt:R-1048": {
+    "box": [
+     1652,
+     485,
+     214,
+     50
+    ],
+    "behind": false
+   },
+   "depedit:R-1048": {
+    "box": [
+     1769,
+     543,
+     97,
+     45
+    ],
+    "behind": false
+   },
+   "adddep": {
+    "box": [
+     294,
+     626,
+     224,
+     59
+    ],
+    "behind": false
+   },
+   "addnote": {
+    "box": [
+     541,
+     630,
+     171,
+     50
+    ],
+    "behind": false
+   }
+  },
+  "regions": {
+   "depsum": [
+    294,
+    382,
+    1595,
+    65
+   ],
+   "deplist": [
+    294,
+    464,
+    1595,
+    146
+   ],
+   "dep:R-1048": [
+    294,
+    464,
+    1595,
+    146
+   ]
+  }
+ },
+ "receipt_sent": {
+  "state": "receipt_sent",
+  "rel": "12.4",
+  "size": [
+   1920,
+   1080
+  ],
+  "controls": {
+   "help": {
+    "box": [
+     1572,
+     11,
+     121,
+     50
+    ],
+    "behind": false
+   },
+   "nav:deals": {
+    "box": [
+     14,
+     136,
+     234,
+     64
+    ],
+    "behind": false
+   },
+   "nav:ledger": {
+    "box": [
+     14,
+     206,
+     234,
+     64
+    ],
+    "behind": false
+   },
+   "nav:bank": {
+    "box": [
+     14,
+     276,
+     234,
+     64
+    ],
+    "behind": false
+   },
+   "nav:reports": {
+    "box": [
+     14,
+     346,
+     234,
+     64
+    ],
+    "behind": false
+   },
+   "back": {
+    "box": [
+     286,
+     136,
+     112,
+     50
+    ],
+    "behind": false
+   },
+   "tab:summary": {
+    "box": [
+     294,
+     298,
+     148,
+     62
+    ],
+    "behind": false
+   },
+   "tab:deposits": {
+    "box": [
+     445,
+     298,
+     140,
+     62
+    ],
+    "behind": false
+   },
+   "tab:commission": {
+    "box": [
+     588,
+     298,
+     178,
+     62
+    ],
+    "behind": false
+   },
+   "tab:documents": {
+    "box": [
+     769,
+     298,
+     169,
+     62
+    ],
+    "behind": false
+   },
+   "depedit:R-1048": {
+    "box": [
+     1769,
+     530,
+     97,
+     45
+    ],
+    "behind": false
+   },
+   "adddep": {
+    "box": [
+     294,
+     612,
+     224,
+     59
+    ],
+    "behind": false
+   },
+   "addnote": {
+    "box": [
+     541,
+     616,
+     171,
+     50
+    ],
+    "behind": false
+   }
+  },
+  "regions": {
+   "depsum": [
+    294,
+    382,
+    1595,
+    65
+   ],
+   "deplist": [
+    294,
+    464,
+    1595,
+    132
+   ],
+   "dep:R-1048": [
+    294,
+    464,
+    1595,
+    132
+   ]
+  }
+ },
+ "ledger": {
+  "state": "ledger",
+  "rel": "12.4",
+  "size": [
+   1920,
+   1080
+  ],
+  "controls": {
+   "help": {
+    "box": [
+     1572,
+     11,
+     121,
+     50
+    ],
+    "behind": false
+   },
+   "nav:deals": {
+    "box": [
+     14,
+     136,
+     234,
+     64
+    ],
+    "behind": false
+   },
+   "nav:ledger": {
+    "box": [
+     14,
+     206,
+     234,
+     64
+    ],
+    "behind": false
+   },
+   "nav:bank": {
+    "box": [
+     14,
+     276,
+     234,
+     64
+    ],
+    "behind": false
+   },
+   "nav:reports": {
+    "box": [
+     14,
+     346,
+     234,
+     64
+    ],
+    "behind": false
+   },
+   "ledfilter": {
+    "box": [
+     1669,
+     160,
+     221,
+     59
+    ],
+    "behind": false
+   }
+  },
+  "regions": {
+   "ledtable": [
+    294,
+    236,
+    1595,
+    185
+   ],
+   "led:R-1041": [
+    295,
+    295,
+    1592,
+    63
+   ],
+   "led:R-1048": [
+    295,
+    357,
+    1592,
+    63
+   ]
+  }
+ },
+ "ledger_unbanked": {
+  "state": "ledger_unbanked",
+  "rel": "12.4",
+  "size": [
+   1920,
+   1080
+  ],
+  "controls": {
+   "help": {
+    "box": [
+     1572,
+     11,
+     121,
+     50
+    ],
+    "behind": false
+   },
+   "nav:deals": {
+    "box": [
+     14,
+     136,
+     234,
+     64
+    ],
+    "behind": false
+   },
+   "nav:ledger": {
+    "box": [
+     14,
+     206,
+     234,
+     64
+    ],
+    "behind": false
+   },
+   "nav:bank": {
+    "box": [
+     14,
+     276,
+     234,
+     64
+    ],
+    "behind": false
+   },
+   "nav:reports": {
+    "box": [
+     14,
+     346,
+     234,
+     64
+    ],
+    "behind": false
+   },
+   "ledfilter": {
+    "box": [
+     1629,
+     160,
+     260,
+     59
+    ],
+    "behind": false
+   }
+  },
+  "regions": {
+   "ledtable": [
+    294,
+    236,
+    1595,
+    122
+   ],
+   "led:R-1048": [
+    295,
+    295,
+    1592,
+    62
+   ]
+  }
+ },
+ "slip_dialog": {
+  "state": "slip_dialog",
+  "rel": "12.4",
+  "size": [
+   1920,
+   1080
+  ],
+  "controls": {
+   "help": {
+    "box": [
+     1572,
+     11,
+     121,
+     50
+    ],
+    "behind": true
+   },
+   "nav:deals": {
+    "box": [
+     14,
+     136,
+     234,
+     64
+    ],
+    "behind": true
+   },
+   "nav:ledger": {
+    "box": [
+     14,
+     206,
+     234,
+     64
+    ],
+    "behind": true
+   },
+   "nav:bank": {
+    "box": [
+     14,
+     276,
+     234,
+     64
+    ],
+    "behind": true
+   },
+   "nav:reports": {
+    "box": [
+     14,
+     346,
+     234,
+     64
+    ],
+    "behind": true
+   },
+   "newslip": {
+    "box": [
+     1558,
+     160,
+     331,
+     59
+    ],
+    "behind": true
+   },
+   "slipitem:R-1048": {
+    "box": [
+     512,
+     397,
+     896,
+     92
+    ],
+    "behind": false
+   },
+   "slipdate": {
+    "box": [
+     512,
+     596,
+     896,
+     62
+    ],
+    "behind": false
+   },
+   "slipcancel": {
+    "box": [
+     1118,
+     773,
+     128,
+     59
+    ],
+    "behind": false
+   },
+   "slipsave": {
+    "box": [
+     1260,
+     773,
+     148,
+     59
+    ],
+    "behind": false
+   }
+  },
+  "regions": {
+   "sliplist": [
+    294,
+    236,
+    1595,
+    170
+   ],
+   "slip:BD-0311": [
+    294,
+    236,
+    1595,
+    170
+   ],
+   "dialog": [
+    484,
+    229,
+    952,
+    623
+   ]
+  }
+ },
+ "slip_saved": {
+  "state": "slip_saved",
+  "rel": "12.4",
+  "size": [
+   1920,
+   1080
+  ],
+  "controls": {
+   "help": {
+    "box": [
+     1572,
+     11,
+     121,
+     50
+    ],
+    "behind": false
+   },
+   "nav:deals": {
+    "box": [
+     14,
+     136,
+     234,
+     64
+    ],
+    "behind": false
+   },
+   "nav:ledger": {
+    "box": [
+     14,
+     206,
+     234,
+     64
+    ],
+    "behind": false
+   },
+   "nav:bank": {
+    "box": [
+     14,
+     276,
+     234,
+     64
+    ],
+    "behind": false
+   },
+   "nav:reports": {
+    "box": [
+     14,
+     346,
+     234,
+     64
+    ],
+    "behind": false
+   },
+   "newslip": {
+    "box": [
+     1558,
+     160,
+     331,
+     59
+    ],
+    "behind": false
+   }
+  },
+  "regions": {
+   "sliplist": [
+    294,
+    236,
+    1595,
+    354
+   ],
+   "slip:BD-0312": [
+    294,
+    236,
+    1595,
+    170
+   ],
+   "slip:BD-0311": [
+    294,
+    420,
+    1595,
+    170
+   ]
+  }
+ },
+ "dlg_123_empty": {
+  "state": "dlg_123_empty",
+  "rel": "12.3",
+  "size": [
+   1920,
+   1080
+  ],
+  "controls": {
+   "help": {
+    "box": [
+     1572,
+     11,
+     121,
+     50
+    ],
+    "behind": true
+   },
+   "nav:deals": {
+    "box": [
+     14,
+     136,
+     234,
+     64
+    ],
+    "behind": true
+   },
+   "nav:ledger": {
+    "box": [
+     14,
+     206,
+     234,
+     64
+    ],
+    "behind": true
+   },
+   "nav:bank": {
+    "box": [
+     14,
+     276,
+     234,
+     64
+    ],
+    "behind": true
+   },
+   "nav:reports": {
+    "box": [
+     14,
+     346,
+     234,
+     64
+    ],
+    "behind": true
+   },
+   "back": {
+    "box": [
+     286,
+     136,
+     112,
+     50
+    ],
+    "behind": true
+   },
+   "tab:summary": {
+    "box": [
+     294,
+     298,
+     148,
+     62
+    ],
+    "behind": true
+   },
+   "tab:deposits": {
+    "box": [
+     445,
+     298,
+     140,
+     62
+    ],
+    "behind": true
+   },
+   "tab:commission": {
+    "box": [
+     588,
+     298,
+     178,
+     62
+    ],
+    "behind": true
+   },
+   "tab:documents": {
+    "box": [
+     769,
+     298,
+     169,
+     62
+    ],
+    "behind": true
+   },
+   "adddep": {
+    "box": [
+     294,
+     556,
+     224,
+     59
+    ],
+    "behind": true
+   },
+   "addnote": {
+    "box": [
+     541,
+     560,
+     171,
+     50
+    ],
+    "behind": true
+   },
+   "amount": {
+    "box": [
+     512,
+     383,
+     392,
+     62
+    ],
+    "behind": false
+   },
+   "date": {
+    "box": [
+     512,
+     501,
+     437,
+     62
+    ],
+    "behind": false
+   },
+   "from": {
+    "box": [
+     971,
+     501,
+     437,
+     62
+    ],
+    "behind": false
+   },
+   "method": {
+    "box": [
+     512,
+     618,
+     437,
+     62
+    ],
+    "behind": false
+   },
+   "more": {
+    "box": [
+     512,
+     718,
+     197,
+     50
+    ],
+    "behind": false
+   },
+   "cancel": {
+    "box": [
+     1073,
+     820,
+     128,
+     59
+    ],
+    "behind": false
+   },
+   "save": {
+    "box": [
+     1215,
+     820,
+     193,
+     59
+    ],
+    "behind": false
+   }
+  },
+  "regions": {
+   "depsum": [
+    294,
+    382,
+    1595,
+    65
+   ],
+   "dialog": [
+    484,
+    182,
+    952,
+    716
+   ]
+  }
+ },
+ "dlg_123_more": {
+  "state": "dlg_123_more",
+  "rel": "12.3",
+  "size": [
+   1920,
+   1080
+  ],
+  "controls": {
+   "help": {
+    "box": [
+     1572,
+     11,
+     121,
+     50
+    ],
+    "behind": true
+   },
+   "nav:deals": {
+    "box": [
+     14,
+     136,
+     234,
+     64
+    ],
+    "behind": true
+   },
+   "nav:ledger": {
+    "box": [
+     14,
+     206,
+     234,
+     64
+    ],
+    "behind": true
+   },
+   "nav:bank": {
+    "box": [
+     14,
+     276,
+     234,
+     64
+    ],
+    "behind": true
+   },
+   "nav:reports": {
+    "box": [
+     14,
+     346,
+     234,
+     64
+    ],
+    "behind": true
+   },
+   "back": {
+    "box": [
+     286,
+     136,
+     112,
+     50
+    ],
+    "behind": true
+   },
+   "tab:summary": {
+    "box": [
+     294,
+     298,
+     148,
+     62
+    ],
+    "behind": true
+   },
+   "tab:deposits": {
+    "box": [
+     445,
+     298,
+     140,
+     62
+    ],
+    "behind": true
+   },
+   "tab:commission": {
+    "box": [
+     588,
+     298,
+     178,
+     62
+    ],
+    "behind": true
+   },
+   "tab:documents": {
+    "box": [
+     769,
+     298,
+     169,
+     62
+    ],
+    "behind": true
+   },
+   "adddep": {
+    "box": [
+     294,
+     556,
+     224,
+     59
+    ],
+    "behind": true
+   },
+   "addnote": {
+    "box": [
+     541,
+     560,
+     171,
+     50
+    ],
+    "behind": true
+   },
+   "amount": {
+    "box": [
+     512,
+     355,
+     392,
+     62
+    ],
+    "behind": false
+   },
+   "date": {
+    "box": [
+     512,
+     473,
+     437,
+     62
+    ],
+    "behind": false
+   },
+   "from": {
+    "box": [
+     971,
+     473,
+     437,
+     62
+    ],
+    "behind": false
+   },
+   "method": {
+    "box": [
+     512,
+     590,
+     437,
+     62
+    ],
+    "behind": false
+   },
+   "more": {
+    "box": [
+     512,
+     690,
+     197,
+     50
+    ],
+    "behind": false
+   },
+   "held123": {
+    "box": [
+     512,
+     751,
+     331,
+     45
+    ],
+    "behind": false
+   },
+   "cancel": {
+    "box": [
+     1073,
+     848,
+     128,
+     59
+    ],
+    "behind": false
+   },
+   "save": {
+    "box": [
+     1215,
+     848,
+     193,
+     59
+    ],
+    "behind": false
+   }
+  },
+  "regions": {
+   "depsum": [
+    294,
+    382,
+    1595,
+    65
+   ],
+   "dialog": [
+    484,
+    154,
+    952,
+    772
+   ]
+  }
+ },
+ "dlg_124_empty": {
+  "state": "dlg_124_empty",
+  "rel": "12.4",
+  "size": [
+   1920,
+   1080
+  ],
+  "controls": {
+   "help": {
+    "box": [
+     1572,
+     11,
+     121,
+     50
+    ],
+    "behind": true
+   },
+   "nav:deals": {
+    "box": [
+     14,
+     136,
+     234,
+     64
+    ],
+    "behind": true
+   },
+   "nav:ledger": {
+    "box": [
+     14,
+     206,
+     234,
+     64
+    ],
+    "behind": true
+   },
+   "nav:bank": {
+    "box": [
+     14,
+     276,
+     234,
+     64
+    ],
+    "behind": true
+   },
+   "nav:reports": {
+    "box": [
+     14,
+     346,
+     234,
+     64
+    ],
+    "behind": true
+   },
+   "back": {
+    "box": [
+     286,
+     136,
+     112,
+     50
+    ],
+    "behind": true
+   },
+   "tab:summary": {
+    "box": [
+     294,
+     298,
+     148,
+     62
+    ],
+    "behind": true
+   },
+   "tab:deposits": {
+    "box": [
+     445,
+     298,
+     140,
+     62
+    ],
+    "behind": true
+   },
+   "tab:commission": {
+    "box": [
+     588,
+     298,
+     178,
+     62
+    ],
+    "behind": true
+   },
+   "tab:documents": {
+    "box": [
+     769,
+     298,
+     169,
+     62
+    ],
+    "behind": true
+   },
+   "adddep": {
+    "box": [
+     294,
+     556,
+     224,
+     59
+    ],
+    "behind": true
+   },
+   "addnote": {
+    "box": [
+     541,
+     560,
+     171,
+     50
+    ],
+    "behind": true
+   },
+   "holder:ours": {
+    "box": [
+     512,
+     354,
+     291,
+     92
+    ],
+    "behind": false
+   },
+   "holder:brokerage": {
+    "box": [
+     814,
+     354,
+     291,
+     92
+    ],
+    "behind": false
+   },
+   "holder:title": {
+    "box": [
+     1117,
+     354,
+     291,
+     92
+    ],
+    "behind": false
+   },
+   "amount": {
+    "box": [
+     512,
+     501,
+     392,
+     62
+    ],
+    "behind": false
+   },
+   "date": {
+    "box": [
+     512,
+     619,
+     437,
+     62
+    ],
+    "behind": false
+   },
+   "from": {
+    "box": [
+     971,
+     619,
+     437,
+     62
+    ],
+    "behind": false
+   },
+   "method": {
+    "box": [
+     512,
+     736,
+     437,
+     62
+    ],
+    "behind": false
+   },
+   "cancel": {
+    "box": [
+     1073,
+     849,
+     128,
+     59
+    ],
+    "behind": false
+   },
+   "save": {
+    "box": [
+     1215,
+     849,
+     193,
+     59
+    ],
+    "behind": false
+   }
+  },
+  "regions": {
+   "depsum": [
+    294,
+    382,
+    1595,
+    65
+   ],
+   "holder": [
+    512,
+    315,
+    896,
+    131
+   ],
+   "dialog": [
+    484,
+    152,
+    952,
+    776
+   ]
+  }
+ },
+ "dlg_124_other": {
+  "state": "dlg_124_other",
+  "rel": "12.4",
+  "size": [
+   1920,
+   1080
+  ],
+  "controls": {
+   "help": {
+    "box": [
+     1572,
+     11,
+     121,
+     50
+    ],
+    "behind": true
+   },
+   "nav:deals": {
+    "box": [
+     14,
+     136,
+     234,
+     64
+    ],
+    "behind": true
+   },
+   "nav:ledger": {
+    "box": [
+     14,
+     206,
+     234,
+     64
+    ],
+    "behind": true
+   },
+   "nav:bank": {
+    "box": [
+     14,
+     276,
+     234,
+     64
+    ],
+    "behind": true
+   },
+   "nav:reports": {
+    "box": [
+     14,
+     346,
+     234,
+     64
+    ],
+    "behind": true
+   },
+   "back": {
+    "box": [
+     286,
+     136,
+     112,
+     50
+    ],
+    "behind": true
+   },
+   "tab:summary": {
+    "box": [
+     294,
+     298,
+     148,
+     62
+    ],
+    "behind": true
+   },
+   "tab:deposits": {
+    "box": [
+     445,
+     298,
+     140,
+     62
+    ],
+    "behind": true
+   },
+   "tab:commission": {
+    "box": [
+     588,
+     298,
+     178,
+     62
+    ],
+    "behind": true
+   },
+   "tab:documents": {
+    "box": [
+     769,
+     298,
+     169,
+     62
+    ],
+    "behind": true
+   },
+   "adddep": {
+    "box": [
+     294,
+     556,
+     224,
+     59
+    ],
+    "behind": true
+   },
+   "addnote": {
+    "box": [
+     541,
+     560,
+     171,
+     50
+    ],
+    "behind": true
+   },
+   "holder:ours": {
+    "box": [
+     512,
+     297,
+     291,
+     92
+    ],
+    "behind": false
+   },
+   "holder:brokerage": {
+    "box": [
+     814,
+     297,
+     291,
+     92
+    ],
+    "behind": false
+   },
+   "holder:title": {
+    "box": [
+     1117,
+     297,
+     291,
+     92
+    ],
+    "behind": false
+   },
+   "hname": {
+    "box": [
+     512,
+     441,
+     588,
+     62
+    ],
+    "behind": false
+   },
+   "amount": {
+    "box": [
+     512,
+     559,
+     392,
+     62
+    ],
+    "behind": false
+   },
+   "date": {
+    "box": [
+     512,
+     676,
+     437,
+     62
+    ],
+    "behind": false
+   },
+   "from": {
+    "box": [
+     971,
+     676,
+     437,
+     62
+    ],
+    "behind": false
+   },
+   "method": {
+    "box": [
+     512,
+     793,
+     437,
+     62
+    ],
+    "behind": false
+   },
+   "cancel": {
+    "box": [
+     1073,
+     907,
+     128,
+     59
+    ],
+    "behind": false
+   },
+   "save": {
+    "box": [
+     1215,
+     907,
+     193,
+     59
+    ],
+    "behind": false
+   }
+  },
+  "regions": {
+   "depsum": [
+    294,
+    382,
+    1595,
+    65
+   ],
+   "holder": [
+    512,
+    258,
+    896,
+    245
+   ],
+   "dialog": [
+    484,
+    95,
+    952,
+    890
+   ]
+  }
+ },
+ "dlg_124_short": {
+  "state": "dlg_124_short",
+  "rel": "12.4",
+  "size": [
+   1920,
+   1080
+  ],
+  "controls": {
+   "help": {
+    "box": [
+     1572,
+     11,
+     121,
+     50
+    ],
+    "behind": true
+   },
+   "nav:deals": {
+    "box": [
+     14,
+     136,
+     234,
+     64
+    ],
+    "behind": true
+   },
+   "nav:ledger": {
+    "box": [
+     14,
+     206,
+     234,
+     64
+    ],
+    "behind": true
+   },
+   "nav:bank": {
+    "box": [
+     14,
+     276,
+     234,
+     64
+    ],
+    "behind": true
+   },
+   "nav:reports": {
+    "box": [
+     14,
+     346,
+     234,
+     64
+    ],
+    "behind": true
+   },
+   "back": {
+    "box": [
+     286,
+     136,
+     112,
+     50
+    ],
+    "behind": true
+   },
+   "tab:summary": {
+    "box": [
+     294,
+     298,
+     148,
+     62
+    ],
+    "behind": true
+   },
+   "tab:deposits": {
+    "box": [
+     445,
+     298,
+     140,
+     62
+    ],
+    "behind": true
+   },
+   "tab:commission": {
+    "box": [
+     588,
+     298,
+     178,
+     62
+    ],
+    "behind": true
+   },
+   "tab:documents": {
+    "box": [
+     769,
+     298,
+     169,
+     62
+    ],
+    "behind": true
+   },
+   "adddep": {
+    "box": [
+     294,
+     556,
+     224,
+     59
+    ],
+    "behind": true
+   },
+   "addnote": {
+    "box": [
+     541,
+     560,
+     171,
+     50
+    ],
+    "behind": true
+   },
+   "holder:ours": {
+    "box": [
+     512,
+     231,
+     291,
+     92
+    ],
+    "behind": false
+   },
+   "holder:brokerage": {
+    "box": [
+     814,
+     231,
+     291,
+     92
+    ],
+    "behind": false
+   },
+   "holder:title": {
+    "box": [
+     1117,
+     231,
+     291,
+     92
+    ],
+    "behind": false
+   },
+   "hname": {
+    "box": [
+     512,
+     376,
+     588,
+     62
+    ],
+    "behind": false
+   },
+   "amount": {
+    "box": [
+     512,
+     493,
+     392,
+     62
+    ],
+    "behind": false
+   },
+   "notify": {
+    "box": [
+     581,
+     626,
+     419,
+     45
+    ],
+    "behind": false
+   },
+   "date": {
+    "box": [
+     512,
+     742,
+     437,
+     62
+    ],
+    "behind": false
+   },
+   "from": {
+    "box": [
+     971,
+     742,
+     437,
+     62
+    ],
+    "behind": false
+   },
+   "method": {
+    "box": [
+     512,
+     859,
+     437,
+     62
+    ],
+    "behind": false
+   },
+   "cancel": {
+    "box": [
+     1073,
+     972,
+     128,
+     59
+    ],
+    "behind": false
+   },
+   "save": {
+    "box": [
+     1215,
+     972,
+     193,
+     59
+    ],
+    "behind": false
+   }
+  },
+  "regions": {
+   "depsum": [
+    294,
+    382,
+    1595,
+    65
+   ],
+   "holder": [
+    512,
+    192,
+    896,
+    245
+   ],
+   "short": [
+    512,
+    569,
+    896,
+    117
+   ],
+   "dialog": [
+    484,
+    29,
+    952,
+    1021
+   ]
+  }
+ },
+ "ch4_123_empty": {
+  "state": "ch4_123_empty",
+  "rel": "12.3",
+  "size": [
+   1920,
+   1080
+  ],
+  "controls": {
+   "help": {
+    "box": [
+     1572,
+     11,
+     121,
+     50
+    ],
+    "behind": true
+   },
+   "nav:deals": {
+    "box": [
+     14,
+     136,
+     234,
+     64
+    ],
+    "behind": true
+   },
+   "nav:ledger": {
+    "box": [
+     14,
+     206,
+     234,
+     64
+    ],
+    "behind": true
+   },
+   "nav:bank": {
+    "box": [
+     14,
+     276,
+     234,
+     64
+    ],
+    "behind": true
+   },
+   "nav:reports": {
+    "box": [
+     14,
+     346,
+     234,
+     64
+    ],
+    "behind": true
+   },
+   "back": {
+    "box": [
+     286,
+     136,
+     112,
+     50
+    ],
+    "behind": true
+   },
+   "tab:summary": {
+    "box": [
+     294,
+     298,
+     148,
+     62
+    ],
+    "behind": true
+   },
+   "tab:deposits": {
+    "box": [
+     445,
+     298,
+     140,
+     62
+    ],
+    "behind": true
+   },
+   "tab:commission": {
+    "box": [
+     588,
+     298,
+     178,
+     62
+    ],
+    "behind": true
+   },
+   "tab:documents": {
+    "box": [
+     769,
+     298,
+     169,
+     62
+    ],
+    "behind": true
+   },
+   "adddep": {
+    "box": [
+     294,
+     556,
+     224,
+     59
+    ],
+    "behind": true
+   },
+   "addnote": {
+    "box": [
+     541,
+     560,
+     171,
+     50
+    ],
+    "behind": true
+   },
+   "amount": {
+    "box": [
+     512,
+     383,
+     392,
+     62
+    ],
+    "behind": false
+   },
+   "date": {
+    "box": [
+     512,
+     501,
+     437,
+     62
+    ],
+    "behind": false
+   },
+   "from": {
+    "box": [
+     971,
+     501,
+     437,
+     62
+    ],
+    "behind": false
+   },
+   "method": {
+    "box": [
+     512,
+     618,
+     437,
+     62
+    ],
+    "behind": false
+   },
+   "more": {
+    "box": [
+     512,
+     718,
+     197,
+     50
+    ],
+    "behind": false
+   },
+   "cancel": {
+    "box": [
+     1073,
+     820,
+     128,
+     59
+    ],
+    "behind": false
+   },
+   "save": {
+    "box": [
+     1215,
+     820,
+     193,
+     59
+    ],
+    "behind": false
+   }
+  },
+  "regions": {
+   "depsum": [
+    294,
+    382,
+    1595,
+    65
+   ],
+   "dialog": [
+    484,
+    182,
+    952,
+    716
+   ]
+  }
+ },
+ "ch4_123_more": {
+  "state": "ch4_123_more",
+  "rel": "12.3",
+  "size": [
+   1920,
+   1080
+  ],
+  "controls": {
+   "help": {
+    "box": [
+     1572,
+     11,
+     121,
+     50
+    ],
+    "behind": true
+   },
+   "nav:deals": {
+    "box": [
+     14,
+     136,
+     234,
+     64
+    ],
+    "behind": true
+   },
+   "nav:ledger": {
+    "box": [
+     14,
+     206,
+     234,
+     64
+    ],
+    "behind": true
+   },
+   "nav:bank": {
+    "box": [
+     14,
+     276,
+     234,
+     64
+    ],
+    "behind": true
+   },
+   "nav:reports": {
+    "box": [
+     14,
+     346,
+     234,
+     64
+    ],
+    "behind": true
+   },
+   "back": {
+    "box": [
+     286,
+     136,
+     112,
+     50
+    ],
+    "behind": true
+   },
+   "tab:summary": {
+    "box": [
+     294,
+     298,
+     148,
+     62
+    ],
+    "behind": true
+   },
+   "tab:deposits": {
+    "box": [
+     445,
+     298,
+     140,
+     62
+    ],
+    "behind": true
+   },
+   "tab:commission": {
+    "box": [
+     588,
+     298,
+     178,
+     62
+    ],
+    "behind": true
+   },
+   "tab:documents": {
+    "box": [
+     769,
+     298,
+     169,
+     62
+    ],
+    "behind": true
+   },
+   "adddep": {
+    "box": [
+     294,
+     556,
+     224,
+     59
+    ],
+    "behind": true
+   },
+   "addnote": {
+    "box": [
+     541,
+     560,
+     171,
+     50
+    ],
+    "behind": true
+   },
+   "amount": {
+    "box": [
+     512,
+     355,
+     392,
+     62
+    ],
+    "behind": false
+   },
+   "date": {
+    "box": [
+     512,
+     473,
+     437,
+     62
+    ],
+    "behind": false
+   },
+   "from": {
+    "box": [
+     971,
+     473,
+     437,
+     62
+    ],
+    "behind": false
+   },
+   "method": {
+    "box": [
+     512,
+     590,
+     437,
+     62
+    ],
+    "behind": false
+   },
+   "more": {
+    "box": [
+     512,
+     690,
+     197,
+     50
+    ],
+    "behind": false
+   },
+   "held123": {
+    "box": [
+     512,
+     751,
+     331,
+     45
+    ],
+    "behind": false
+   },
+   "cancel": {
+    "box": [
+     1073,
+     848,
+     128,
+     59
+    ],
+    "behind": false
+   },
+   "save": {
+    "box": [
+     1215,
+     848,
+     193,
+     59
+    ],
+    "behind": false
+   }
+  },
+  "regions": {
+   "depsum": [
+    294,
+    382,
+    1595,
+    65
+   ],
+   "dialog": [
+    484,
+    154,
+    952,
+    772
+   ]
+  }
+ }
+}

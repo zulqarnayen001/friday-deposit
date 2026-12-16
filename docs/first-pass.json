@@ -1,0 +1,98 @@
+{
+ "run_at": "2026-12-16T09:53:04",
+ "run_at_text": "Dec 16, 2026 at 09:53",
+ "tool": "tools/first_pass.py",
+ "checks": [
+  {
+   "group": "Brand",
+   "name": "Banned words and phrases absent from visible copy",
+   "status": "pass",
+   "count": 0,
+   "evidence": "Searched 13 sources (8 pages, 4 PDFs, every line in sim/lines.js) for 7 banned words, 5 company and product names outside the disclaimer, 13 AI vendor names, and dashes used as punctuation. None found."
+  },
+  {
+   "group": "Brand",
+   "name": "Sentence case headings",
+   "status": "pass",
+   "count": 0,
+   "evidence": "105 headings on 8 pages. Capitals only on the first word, after a full stop, and on names (people, the firm, the product, days, SCORM, LMS, AI)."
+  },
+  {
+   "group": "Brand",
+   "name": "Product and screen names spelled one way",
+   "status": "pass",
+   "count": 0,
+   "evidence": "Checked 9 names (the product, the firm, the dialog and its labels, the screens, \"cheque\") for other spellings in the same 13 sources. One spelling each."
+  },
+  {
+   "group": "Brand",
+   "name": "Disclaimer on every page",
+   "status": "pass",
+   "count": 0,
+   "evidence": "The disclaimer line is on all 8 pages and in all 4 PDFs."
+  },
+  {
+   "group": "Brand",
+   "name": "Colours used are from the token list",
+   "status": "pass",
+   "count": 0,
+   "evidence": "Every colour in site.css and player.css is one of the 25 colour tokens (or a token with transparency; black only for an image mask)."
+  },
+  {
+   "group": "Accuracy",
+   "name": "Every screen label quoted in the script exists in the build",
+   "status": "pass",
+   "count": 0,
+   "evidence": "28 labels from sim/steps.js and the help article, each found word for word in the app's source."
+  },
+  {
+   "group": "Accuracy",
+   "name": "Captions match the script word for word",
+   "status": "pass",
+   "count": 0,
+   "evidence": "72 caption cues in 4 files (record-a-deposit.vtt, whats-new-12-4.vtt, ch4-release-12-4.vtt, ch4-release-12-3.vtt) against their 21 narration lines in sim/lines.js; the words match. Dollar amounts, deal numbers and release numbers may be figures in the captions; anything else must be word for word."
+  },
+  {
+   "group": "Accuracy",
+   "name": "Figures in captions match the deal data",
+   "status": "pass",
+   "count": 0,
+   "evidence": "3 figures in the captions of 4 files ($20,000, 12.4, 2611), each found in the app's deal data."
+  },
+  {
+   "group": "Accuracy",
+   "name": "Every internal link and download resolves",
+   "status": "pass",
+   "count": 0,
+   "evidence": "227 relative links, downloads and frame sources on 8 pages, each to a file that exists (and an id that exists, for #links)."
+  },
+  {
+   "group": "Accessibility",
+   "name": "Caption cues at most 2 lines and 20 characters a second",
+   "status": "pass",
+   "count": 0,
+   "evidence": "72 cues in 4 caption files: none over 2 lines or 20 characters a second."
+  },
+  {
+   "group": "Accessibility",
+   "name": "Every image has alt text",
+   "status": "pass",
+   "count": 0,
+   "evidence": "76 images on 8 pages, each with an alt attribute (empty only where the picture repeats the text beside it)."
+  },
+  {
+   "group": "Accessibility",
+   "name": "Contrast of every token pair",
+   "status": "pass",
+   "count": 0,
+   "evidence": "28 text and control pairs from the tokens, all at 4.5:1 or more for text and 3:1 for focus rings and controls. Lowest text pair: white on ember, 4.63:1."
+  },
+  {
+   "group": "Accessibility",
+   "name": "Automated axe results per page",
+   "status": "pass",
+   "count": 0,
+   "evidence": "axe-core 4.14.1, 50 runs (32 page and width pairs, plus every course section, stepper step and player menu): no serious or critical results. Run 2026-12-16 09:20."
+  }
+ ]
+}
